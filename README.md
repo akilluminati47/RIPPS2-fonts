@@ -124,6 +124,20 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+## Istok Web, for the RiptOPL themes
+
+RIPPS2-themes ships RiptOPL's built-in looks (IncebtIon, Korium, PSBBN Flow, Coverflow, Grid) as theme folders. RiptOPL
+draws them in a commercial face that cannot be shared, so those folders carry **Istok Web** instead: a free humanist sans
+with Latin, Greek and Cyrillic, close in shape and spacing and easy to read at the PS2's 17 px menu size.
+
+| File | Use |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` in those themes (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | a bold slot, for a theme that wants one |
+
+Istok Web is Andrey V. Panov's, under the SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+its Reserved Font Name is Istok. It is shipped unchanged.
+
 ## Licence
 
 - The fonts: [SIL Open Font License 1.1](LICENSE-OFL). Use them, bundle them, change them; a changed font
