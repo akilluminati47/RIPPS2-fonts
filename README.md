@@ -126,9 +126,8 @@ python tools/build.py
 
 ## Istok Web, for the RiptOPL themes
 
-RIPPS2-themes ships RiptOPL's built-in looks (IncebtIon, Korium, PSBBN Flow, Coverflow, Grid) as theme folders. RiptOPL
-draws them in a commercial face that cannot be shared, so those folders carry **Istok Web** instead: a free humanist sans
-with Latin, Greek and Cyrillic, close in shape and spacing and easy to read at the PS2's 17 px menu size.
+The RiptOPL themes in RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) use **Istok Web**: a free sans
+close to RiptOPL's own face, which cannot be shared. Latin, Greek and Cyrillic; easy to read at 17 px.
 
 | File | Use |
 |---|---|
