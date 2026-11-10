@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Fájl | Használat |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Változat | Vastagság | Kis- és nagybetű | A RIPPS2-ben |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, a RiptOPL témákhoz"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "A [RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) teljes egészében ezekkel van szedve. Az OPL-család bármely más témája a saját mappájából használhatja a TTF-eket, mint bármely betűtípust."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Alap latin, Latin-1 és Kiterjesztett latin A/B: 337 kódpont minden változatban. Az ékezetes betűk egyelőre alapbetűjükként jelennek meg. A teljes lista: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` ezekben a témákban (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Összeállítás"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "A RIPPS2-themes RiptOPL témái (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) az **Istok Webet** használják: egy szabad sans,\namely közel áll a RiptOPL saját betűtípusához, ami nem osztható meg. Latin, görög és cirill; 17 px-en jól olvasható."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Letöltés"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Egy RIPPS2-témában** a betűtípusok már benne vannak a `RIPPS2.elf` fájlban; csak nevezd meg őket, semmit nem kell mellékelni:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Az Istok Web Andrey V. Panové, a SIL Open Font License 1.1 alatt ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\na fenntartott betűtípusneve Istok. Változtatás nélkül szállítjuk."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | vastag vonal | valódi kisbetűk | begépelt szöveg, a képernyő-billentyűzet, leírások |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | félkövér hely, olyan témához, amelyik kér ilyet |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

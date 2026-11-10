@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| فایل | کاربرد |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| برش | ضخامت | حالت حروف | در RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web، برای تم‌های RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) سراسر با آن‌ها چیده شده است. هر پوستهٔ دیگری از خانوادهٔ OPL می‌تواند فایل‌های TTF را مثل هر قلمی از پوشهٔ خودش به کار ببرد."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "لاتین پایه، Latin-1 و لاتین گسترده A/B: ‏۳۳۷ نقطهٔ کد در هر برش. فعلاً حروف تکیه‌دار به شکل حرف پایه‌شان کشیده می‌شوند. فهرست کامل: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` در آن تم‌ها (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## ساخت"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "تم‌های RiptOPL در RIPPS2-themes (Korium، Korium Coverflow، PSBBN Flow، PSBBN List) از **Istok Web** استفاده می‌کنند: یک sans رایگان\nنزدیک به فونت خود RiptOPL که قابل اشتراک نیست. لاتین، یونانی و سیریلیک؛ در ۱۷ px به‌راحتی خوانده می‌شود."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## دانلود"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**در یک پوستهٔ RIPPS2** قلم‌ها از قبل درون `RIPPS2.elf` هستند؛ نامشان را بیاورید و چیزی نفرستید:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web از Andrey V. Panov است، تحت SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nنام رزروشدهٔ فونت آن Istok است. بدون تغییر عرضه می‌شود."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | خط ضخیم | حروف کوچک واقعی | متن تایپ‌شده، صفحه‌کلید روی صفحه، توضیحات |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | جایگاهی برای ضخیم، برای تمی که بخواهد |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

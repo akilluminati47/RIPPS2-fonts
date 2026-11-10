@@ -127,6 +127,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web, a RiptOPL témákhoz
+
+A RIPPS2-themes RiptOPL témái (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) az **Istok Webet** használják: egy szabad sans,
+amely közel áll a RiptOPL saját betűtípusához, ami nem osztható meg. Latin, görög és cirill; 17 px-en jól olvasható.
+
+| Fájl | Használat |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` ezekben a témákban (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | félkövér hely, olyan témához, amelyik kér ilyet |
+
+Az Istok Web Andrey V. Panové, a SIL Open Font License 1.1 alatt ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+a fenntartott betűtípusneve Istok. Változtatás nélkül szállítjuk.
+
 <a id="licence"></a>
 
 ## Licenc

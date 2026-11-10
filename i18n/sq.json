@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Skedari | Përdorimi |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Prerja | Trashësia | Shkronja | Në RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, për temat e RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) është shtypur tërësisht me to. Çdo temë tjetër e familjes OPL mund t’i përdorë TTF-të nga dosja e vet si çdo shkronjë."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Latinishtja bazë, Latin-1 dhe Latinishtja e zgjeruar A/B: 337 pika kodi në çdo prerje. Për tani shkronjat me theks vizatohen si shkronja e tyre bazë. Lista e plotë: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` në ato tema (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Ndërtimi"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Temat e RiptOPL në RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) përdorin **Istok Web**: një sans falas\nafër shkronjave të vetë RiptOPL, që nuk mund të ndahen. Latin, greqisht dhe cirilik; e lehtë për t'u lexuar në 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Shkarko"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Në një temë RIPPS2** shkronjat janë tashmë brenda `RIPPS2.elf`; thjesht emërtoji, pa dërguar asgjë:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web është e Andrey V. Panov, nën SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nemri i saj i rezervuar është Istok. Shpërndahet pa ndryshime."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | vijë e trashë | të vogla të vërteta | tekst i shtypur, tastiera në ekran, përshkrime |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | një vend për të trashën, për një temë që e do |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

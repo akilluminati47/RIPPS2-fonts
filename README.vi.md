@@ -127,6 +127,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web, cho các theme RiptOPL
+
+Các theme RiptOPL trong RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) dùng **Istok Web**: một phông sans miễn phí
+gần với phông riêng của RiptOPL vốn không thể chia sẻ. Có Latin, Hy Lạp và Cyrillic; dễ đọc ở 17 px.
+
+| Tệp | Công dụng |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` trong các theme đó (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | một ô cho chữ đậm, dành cho theme muốn có |
+
+Istok Web là của Andrey V. Panov, theo giấy phép SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+tên phông được bảo lưu là Istok. Được phát hành nguyên vẹn.
+
 <a id="licence"></a>
 
 ## Giấy phép

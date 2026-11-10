@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Fișier | Utilizare |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Variantă | Grosime | Majuscule/minuscule | În RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, pentru temele RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) este cules în întregime cu ele. Orice altă temă din familia OPL poate folosi fișierele TTF din propriul folder, ca pe orice font."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Latină de bază, Latin-1 și Latină extinsă A/B: 337 de puncte de cod în fiecare variantă. Deocamdată literele cu diacritice apar ca litera lor de bază. Lista completă: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` în acele teme (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Construire"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Temele RiptOPL din RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) folosesc **Istok Web**: un font sans gratuit,\napropiat de fontul propriu al RiptOPL, care nu poate fi distribuit. Latin, grecesc și chirilic; ușor de citit la 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Descărcare"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Într-o temă RIPPS2** fonturile sunt deja în `RIPPS2.elf`; numește-le și nu trimite nimic:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web este al lui Andrey V. Panov, sub SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nnumele rezervat al fontului este Istok. Este livrat nemodificat."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | linie groasă | minuscule adevărate | text tastat, tastatura de pe ecran, descrieri |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | un loc pentru bold, pentru o temă care vrea unul |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

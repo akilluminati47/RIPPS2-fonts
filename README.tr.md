@@ -127,6 +127,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web, RiptOPL temaları için
+
+RIPPS2-themes içindeki RiptOPL temaları (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) **Istok Web** kullanır: RiptOPL'ün paylaşılamayan
+kendi yazı tipine yakın ücretsiz bir sans. Latin, Yunan ve Kiril; 17 px'te okuması kolay.
+
+| Dosya | Kullanım |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | bu temalarda `default_font` (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | kalın bir yuva isteyen tema için |
+
+Istok Web, Andrey V. Panov'a aittir ve SIL Open Font License 1.1 altındadır ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+ayrılmış yazı tipi adı Istok'tur. Değiştirilmeden dağıtılır.
+
 <a id="licence"></a>
 
 ## Lisans

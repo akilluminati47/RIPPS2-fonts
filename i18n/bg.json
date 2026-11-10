@@ -114,5 +114,29 @@
  "feecb25b5a3c": {
   "en": "feecb25b5a3c",
   "t": "### Bold"
+ },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, за темите на RiptOPL"
+ },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Темите на RiptOPL в RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) използват **Istok Web**: свободен sans,\nблизък до собствения шрифт на RiptOPL, който не може да се споделя. Латиница, гръцки и кирилица; чете се лесно при 17 px."
+ },
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Файл | Употреба |"
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` в тези теми (17 px) |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | място за получер, за тема, която иска такова |"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web е на Andrey V. Panov, под SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nнеговото Reserved Font Name е Istok. Доставя се непроменен."
  }
 }

@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Dosya | Kullanım |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Kesim | Kalınlık | Harf | RIPPS2 içinde |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, RiptOPL temaları için"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) tamamen bunlarla dizilmiştir. OPL ailesinin başka her teması TTF dosyalarını herhangi bir yazı tipi gibi kendi klasöründen kullanabilir."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Temel Latin, Latin-1 ve Genişletilmiş Latin A/B: her kesimde 337 kod noktası. Aksanlı harfler şimdilik temel harfleri olarak çizilir. Tam liste: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | bu temalarda `default_font` (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Derleme"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "RIPPS2-themes içindeki RiptOPL temaları (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) **Istok Web** kullanır: RiptOPL'ün paylaşılamayan\nkendi yazı tipine yakın ücretsiz bir sans. Latin, Yunan ve Kiril; 17 px'te okuması kolay."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## İndir"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Bir RIPPS2 temasında** yazı tipleri zaten `RIPPS2.elf` içindedir; adlarını verin, hiçbir şey göndermeyin:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web, Andrey V. Panov'a aittir ve SIL Open Font License 1.1 altındadır ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nayrılmış yazı tipi adı Istok'tur. Değiştirilmeden dağıtılır."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | kalın çizgi | gerçek küçük harf | yazılan metin, ekran klavyesi, açıklamalar |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | kalın bir yuva isteyen tema için |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

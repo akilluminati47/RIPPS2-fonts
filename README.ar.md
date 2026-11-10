@@ -129,6 +129,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web، لثيمات RiptOPL
+
+تستخدم ثيمات RiptOPL في RIPPS2-themes (Korium وKorium Coverflow وPSBBN Flow وPSBBN List) خط **Istok Web**: خط sans مجاني
+قريب من خط RiptOPL الخاص الذي لا يمكن مشاركته. لاتيني ويوناني وسيريلي؛ سهل القراءة بحجم 17 px.
+
+| الملف | الاستخدام |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` في تلك الثيمات (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | خانة للخط الغامق، لثيم يريد واحدة |
+
+خط Istok Web لـ Andrey V. Panov، برخصة SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+واسمه المحجوز هو Istok. يُوزَّع دون تغيير.
+
 <a id="licence"></a>
 
 ## الترخيص

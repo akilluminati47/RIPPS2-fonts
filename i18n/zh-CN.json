@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| 文件 | 用途 |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| 字重款式 | 粗细 | 大小写 | 在 RIPPS2 中 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web，用于 RiptOPL 主题"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) 完全用它们排版。OPL 系列的任何其他主题都可以像使用其他字体一样，从自己的文件夹使用这些 TTF。"
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Basic Latin、Latin-1 和 Latin Extended-A/B：每款 337 个码位。带重音的字母目前画作其基本字母。完整列表：[docs/charset.md](docs/charset.md)。"
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | 这些主题中的 `default_font` (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## 构建"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "RIPPS2-themes 中的 RiptOPL 主题 (Korium、Korium Coverflow、PSBBN Flow、PSBBN List) 使用 **Istok Web**：一款免费的无衬线字体，\n接近 RiptOPL 自己那款无法分享的字体。支持拉丁、希腊和西里尔字母；在 17 px 下易于阅读。"
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## 下载"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**在 RIPPS2 主题中**，字体已经在 `RIPPS2.elf` 里；写上名字即可，什么都不用附带："
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web 归 Andrey V. Panov 所有，采用 SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt))；\n其保留字体名称为 Istok。原样分发，未作修改。"
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | 粗笔画 | 真正的小写 | 输入的文字、屏幕键盘、说明 |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | 粗体槽位，供需要的主题使用 |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

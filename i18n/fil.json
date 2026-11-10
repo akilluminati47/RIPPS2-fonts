@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| File | Gamit |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Cut | Kapal | Laki ng titik | Sa RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, para sa mga tema ng RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "Ang [RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) ay buong isinulat gamit ang mga ito. Anumang ibang tema sa pamilya ng OPL ay puwedeng gumamit ng mga TTF mula sa sarili nitong folder tulad ng anumang font."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Basic Latin, Latin-1 at Latin Extended-A/B: 337 code point sa bawat cut. Sa ngayon, iginuguhit ang mga titik na may tuldik bilang kanilang batayang titik. Ang buong listahan: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` sa mga temang iyon (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Pagbuo"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Ang mga tema ng RiptOPL sa RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) ay gumagamit ng **Istok Web**: isang libreng sans\nna malapit sa sariling font ng RiptOPL na hindi maibabahagi. Latin, Greek at Cyrillic; madaling basahin sa 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## I-download"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Sa isang tema ng RIPPS2** nasa loob na ng `RIPPS2.elf` ang mga font; pangalanan lang ang mga ito at walang ipapadala:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Ang Istok Web ay kay Andrey V. Panov, sa ilalim ng SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nang Reserved Font Name nito ay Istok. Ipinapadala ito nang hindi binago."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | makapal na guhit | tunay na maliliit na titik | tinipang teksto, ang on-screen keyboard, mga paglalarawan |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | isang bold na slot, para sa temang nangangailangan nito |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Berkas | Kegunaan |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Potongan | Ketebalan | Huruf | Di RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, untuk tema RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) seluruhnya disusun dengannya. Tema lain dari keluarga OPL mana pun bisa memakai TTF dari foldernya sendiri seperti fon lainnya."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Latin Dasar, Latin-1, dan Latin Diperluas A/B: 337 titik kode di setiap potongan. Untuk sementara huruf beraksen digambar sebagai huruf dasarnya. Daftar lengkap: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` di tema-tema itu (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Membangun"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Tema RiptOPL di RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) memakai **Istok Web**: font sans gratis\nyang mirip font RiptOPL sendiri, yang tidak bisa dibagikan. Latin, Yunani, dan Sirilik; mudah dibaca pada 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Unduh"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Di tema RIPPS2** fon sudah ada di dalam `RIPPS2.elf`; cukup sebut namanya, tidak perlu mengirim apa pun:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web milik Andrey V. Panov, berlisensi SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nReserved Font Name-nya adalah Istok. Dikirim tanpa perubahan."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | goresan tebal | huruf kecil asli | teks yang diketik, papan ketik layar, deskripsi |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | slot tebal, untuk tema yang memerlukannya |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

@@ -127,6 +127,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web, pro motivy RiptOPL
+
+Motivy RiptOPL v RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) používají **Istok Web**: volné bezpatkové písmo
+blízké vlastnímu písmu RiptOPL, které sdílet nelze. Latinka, řečtina a cyrilice; dobře čitelné při 17 px.
+
+| Soubor | Použití |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` v těch motivech (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | místo pro tučné písmo, pro motiv, který ho chce |
+
+Istok Web je od Andreye V. Panova, pod licencí SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+jeho Reserved Font Name je Istok. Dodává se beze změn.
+
 ## Licence
 
 - Písma: [SIL Open Font License 1.1](LICENSE-OFL). Používejte je, přikládejte je, upravujte je; upravené písmo dostane nový název.

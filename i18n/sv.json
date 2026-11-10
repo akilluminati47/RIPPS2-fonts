@@ -114,5 +114,29 @@
  "feecb25b5a3c": {
   "en": "feecb25b5a3c",
   "t": "### Bold"
+ },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, för RiptOPL-temana"
+ },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "RiptOPL-temana i RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) använder **Istok Web**: en fri sans\nnära RiptOPL:s eget typsnitt, som inte kan delas. Latin, grekiska och kyrilliska; lättläst vid 17 px."
+ },
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Fil | Användning |"
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` i de temana (17 px) |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | en fet plats, för ett tema som vill ha en |"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web är Andrey V. Panovs, under SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\ndess Reserved Font Name är Istok. Den levereras oförändrad."
  }
 }

@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| ໄຟລ໌ | ການໃຊ້ |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| ແບບ | ຄວາມໜາ | ຕົວໃຫຍ່/ນ້ອຍ | ໃນ RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, ສຳລັບທີມ RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) ຈັດພິມດ້ວຍພວກມັນທັງໝົດ. ທີມອື່ນໃດໆໃນຕະກູນ OPL ສາມາດໃຊ້ໄຟລ໌ TTF ຈາກໂຟນເດີຂອງຕົນເອງຄືກັບຟອນໃດໆ."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "ລາຕິນພື້ນຖານ, Latin-1 ແລະ ລາຕິນຂະຫຍາຍ A/B: 337 ຈຸດລະຫັດໃນແຕ່ລະແບບ. ຕອນນີ້ຕົວອັກສອນທີ່ມີເຄື່ອງໝາຍແຕ້ມເປັນຕົວພື້ນຖານ. ລາຍການເຕັມ: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` ໃນທີມເຫຼົ່ານັ້ນ (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## ການສ້າງ"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "ທີມ RiptOPL ໃນ RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) ໃຊ້ **Istok Web**: ຟອນ sans ຟຣີ\nທີ່ໃກ້ຄຽງກັບຟອນຂອງ RiptOPL ເອງ ເຊິ່ງແບ່ງປັນບໍ່ໄດ້. Latin, ກຣີກ ແລະ ຊີຣິລລິກ; ອ່ານງ່າຍທີ່ 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## ດາວໂຫຼດ"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**ໃນທີມຂອງ RIPPS2** ຟອນມີຢູ່ໃນ `RIPPS2.elf` ແລ້ວ; ພຽງແຕ່ໃສ່ຊື່ ບໍ່ຕ້ອງສົ່ງຫຍັງ:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web ເປັນຂອງ Andrey V. Panov, ພາຍໃຕ້ SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nຊື່ຟອນທີ່ສະຫງວນຄື Istok. ແຈກຢາຍໂດຍບໍ່ມີການປ່ຽນແປງ."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | ເສັ້ນໜາ | ຕົວນ້ອຍແທ້ | ຂໍ້ຄວາມທີ່ພິມ, ແປ້ນພິມເທິງຈໍ, ຄຳອະທິບາຍ |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | ຊ່ອງຕົວໜາ, ສຳລັບທີມທີ່ຕ້ອງການ |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

@@ -114,5 +114,29 @@
  "feecb25b5a3c": {
   "en": "feecb25b5a3c",
   "t": "### Bold"
+ },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, dla motywów RiptOPL"
+ },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Motywy RiptOPL w RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) używają **Istok Web**: wolnego kroju bezszeryfowego\nbliskiego własnej czcionce RiptOPL, której nie wolno udostępniać. Łacina, greka i cyrylica; dobrze czytelny w 17 px."
+ },
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Plik | Zastosowanie |"
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` w tych motywach (17 px) |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | miejsce na pogrubienie, dla motywu, który go chce |"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web jest autorstwa Andreya V. Panova, na licencji SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\njego Reserved Font Name to Istok. Dołączony bez zmian."
  }
 }

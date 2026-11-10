@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| File | Gamit |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Cut | Gibag-on | Gidak-on sa letra | Sa RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, para sa mga tema sa RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "Ang [RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) tibuok nga gisulat niini. Bisan unsang laing tema sa pamilya sa OPL makagamit sa mga TTF gikan sa kaugalingon niining folder sama sa bisan unsang font."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Basic Latin, Latin-1 ug Latin Extended-A/B: 337 ka code point sa matag cut. Sa pagkakaron, ang mga letra nga may tuldik gidrowing ingon nga ilang batakang letra. Ang tibuok lista: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` niadtong mga tema (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Paghimo"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Ang mga tema sa RiptOPL sa RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) naggamit og **Istok Web**: usa ka libre nga sans\nnga duol sa kaugalingong font sa RiptOPL nga dili mabahin. Latin, Greek ug Cyrillic; sayon basahon sa 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## I-download"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Sa usa ka tema sa RIPPS2** anaa na sa sulod sa `RIPPS2.elf` ang mga font; nganli lang sila ug ayaw pagpadala og bisan unsa:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Ang Istok Web iya ni Andrey V. Panov, ubos sa SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nang Reserved Font Name niini mao ang Istok. Gipadala kini nga wala giusab."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | baga nga linya | tinuod nga gagmay nga letra | gi-type nga teksto, ang keyboard sa screen, mga paghulagway |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | usa ka bold nga slot, para sa temang nagkinahanglan niini |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

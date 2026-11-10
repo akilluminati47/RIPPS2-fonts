@@ -114,5 +114,29 @@
  "feecb25b5a3c": {
   "en": "feecb25b5a3c",
   "t": "### Bold"
+ },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, za RiptOPL teme"
+ },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "RiptOPL teme u RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) koriste **Istok Web**: slobodan sans\nblizak RiptOPL-ovu vlastitom fontu, koji se ne smije dijeliti. Latinica, grčki i ćirilica; lako se čita pri 17 px."
+ },
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Datoteka | Namjena |"
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` u tim temama (17 px) |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | mjesto za podebljano, za temu koja ga želi |"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web je djelo Andreya V. Panova, pod licencijom SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\nnjegov Reserved Font Name je Istok. Isporučuje se neizmijenjen."
  }
 }

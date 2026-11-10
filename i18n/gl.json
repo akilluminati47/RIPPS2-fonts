@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Ficheiro | Uso |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Corte | Grosor | Caixa | En RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, para os temas de RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) está composto enteiro con elas. Calquera outro tema da familia OPL pode usar os TTF dende o seu propio cartafol coma calquera fonte."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Latín básico, Latin-1 e Latín estendido A/B: 337 puntos de código en cada corte. Polo de agora as letras con acento debúxanse como a súa letra base. A lista completa: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` neses temas (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Compilación"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Os temas de RiptOPL en RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) usan **Istok Web**: unha sans libre\nmoi parecida ao tipo de letra propio de RiptOPL, que non se pode compartir. Latino, grego e cirílico; fácil de ler a 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Descarga"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Nun tema de RIPPS2** as fontes xa están dentro de `RIPPS2.elf`; nomeaas e non envíes nada:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web é de Andrey V. Panov, baixo a SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\no seu Reserved Font Name é Istok. Distribúese sen cambios."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | trazo groso | minúsculas de verdade | texto escrito, o teclado en pantalla, descricións |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | unha ranura en negra, para un tema que a queira |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

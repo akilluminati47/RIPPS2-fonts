@@ -1,4 +1,8 @@
 {
+ "00b14b56950e": {
+  "en": "00b14b56950e",
+  "t": "| Tệp | Công dụng |"
+ },
  "0490038ba0b8": {
   "en": "0490038ba0b8",
   "t": "# RIPPS2 Sleek"
@@ -7,6 +11,10 @@
   "en": "05f2c973c9c1",
   "t": "| Kiểu | Độ đậm | Hoa/thường | Trong RIPPS2 |"
  },
+ "1860ffbc497f": {
+  "en": "1860ffbc497f",
+  "t": "## Istok Web, cho các theme RiptOPL"
+ },
  "1b279fa9c98b": {
   "en": "1b279fa9c98b",
   "t": "[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) được sắp chữ hoàn toàn bằng chúng. Bất kỳ giao diện nào khác thuộc họ OPL cũng có thể dùng các tệp TTF từ thư mục riêng như mọi phông chữ."
@@ -14,6 +22,10 @@
  "1c6f7781ab12": {
   "en": "1c6f7781ab12",
   "t": "Latin cơ bản, Latin-1 và Latin mở rộng A/B: 337 điểm mã ở mỗi kiểu. Hiện tại chữ có dấu được vẽ như chữ gốc. Danh sách đầy đủ: [docs/charset.md](docs/charset.md)."
+ },
+ "22ba5eed7fb4": {
+  "en": "22ba5eed7fb4",
+  "t": "| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` trong các theme đó (17 px) |"
  },
  "3663904fb567": {
   "en": "3663904fb567",
@@ -59,6 +71,10 @@
   "en": "8d172e8849aa",
   "t": "## Dựng"
  },
+ "a0917d491325": {
+  "en": "a0917d491325",
+  "t": "Các theme RiptOPL trong RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) dùng **Istok Web**: một phông sans miễn phí\ngần với phông riêng của RiptOPL vốn không thể chia sẻ. Có Latin, Hy Lạp và Cyrillic; dễ đọc ở 17 px."
+ },
  "a0e1ccb99d8a": {
   "en": "a0e1ccb99d8a",
   "t": "## Tải về"
@@ -74,6 +90,10 @@
  "a646873227b1": {
   "en": "a646873227b1",
   "t": "**Trong giao diện RIPPS2** phông chữ đã nằm sẵn trong `RIPPS2.elf`; chỉ cần ghi tên, không phải gửi kèm gì:"
+ },
+ "ab3290431f35": {
+  "en": "ab3290431f35",
+  "t": "Istok Web là của Andrey V. Panov, theo giấy phép SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));\ntên phông được bảo lưu là Istok. Được phát hành nguyên vẹn."
  },
  "ae40e604a32b": {
   "en": "ae40e604a32b",
@@ -102,6 +122,10 @@
  "df19ce4bb017": {
   "en": "df19ce4bb017",
   "t": "| **Bold Case** | nét đậm | chữ thường thật | văn bản gõ vào, bàn phím trên màn hình, mô tả |"
+ },
+ "e2d1360543c9": {
+  "en": "e2d1360543c9",
+  "t": "| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | một ô cho chữ đậm, dành cho theme muốn có |"
  },
  "f74efa3e6207": {
   "en": "f74efa3e6207",

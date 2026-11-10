@@ -127,6 +127,21 @@ pip install -r requirements.txt
 python tools/build.py
 ```
 
+<a id="istok-web-for-the-riptopl-themes"></a>
+
+## Istok Web, ສຳລັບທີມ RiptOPL
+
+ທີມ RiptOPL ໃນ RIPPS2-themes (Korium, Korium Coverflow, PSBBN Flow, PSBBN List) ໃຊ້ **Istok Web**: ຟອນ sans ຟຣີ
+ທີ່ໃກ້ຄຽງກັບຟອນຂອງ RiptOPL ເອງ ເຊິ່ງແບ່ງປັນບໍ່ໄດ້. Latin, ກຣີກ ແລະ ຊີຣິລລິກ; ອ່ານງ່າຍທີ່ 17 px.
+
+| ໄຟລ໌ | ການໃຊ້ |
+|---|---|
+| [fonts/istok-web/IstokWeb-Regular.ttf](fonts/istok-web/IstokWeb-Regular.ttf) | `default_font` ໃນທີມເຫຼົ່ານັ້ນ (17 px) |
+| [fonts/istok-web/IstokWeb-Bold.ttf](fonts/istok-web/IstokWeb-Bold.ttf) | ຊ່ອງຕົວໜາ, ສຳລັບທີມທີ່ຕ້ອງການ |
+
+Istok Web ເປັນຂອງ Andrey V. Panov, ພາຍໃຕ້ SIL Open Font License 1.1 ([fonts/istok-web/OFL.txt](fonts/istok-web/OFL.txt));
+ຊື່ຟອນທີ່ສະຫງວນຄື Istok. ແຈກຢາຍໂດຍບໍ່ມີການປ່ຽນແປງ.
+
 <a id="licence"></a>
 
 ## ໃບອະນຸຍາດ
