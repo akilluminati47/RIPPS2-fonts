@@ -38,7 +38,7 @@
 
 <p align="center"><sub>Terjemahan README bahasa Inggris; jika berbeda, yang berlaku bahasa Inggris. <a href="README.md">English</a></sub></p>
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">Tema</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">Fon</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">Tema</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">Fon</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 ![RIPPS2 Sleek](docs/logo.png)
 
@@ -46,10 +46,10 @@
 
 [![License OFL](https://img.shields.io/badge/license-OFL--1.1-orange?style=flat-square)](LICENSE-OFL)
 [![License MIT](https://img.shields.io/badge/tools-MIT-green?style=flat-square)](LICENSE-MIT)
-[![Releases](https://img.shields.io/github/v/release/akilluminati47/RIPPS2-fonts?style=flat-square)](https://github.com/akilluminati47/RIPPS2-fonts/releases)
-[![RIPPS2](https://img.shields.io/badge/made_for-RIPPS2-3c6ef0?style=flat-square)](https://github.com/akilluminati47/RIPPS2)
+[![Releases](https://img.shields.io/github/v/release/akilluminati47/RIPPS2-fonts?style=flat-square)](https://gitlab.com/akilluminati247/RIPPS2-fonts/-/releases)
+[![RIPPS2](https://img.shields.io/badge/made_for-RIPPS2-3c6ef0?style=flat-square)](https://gitlab.com/akilluminati247/RIPPS2)
 
-Jenis huruf yang digambar untuk [RIPPS2](https://github.com/akilluminati47/RIPPS2), front end PS2: menunya, petunjuk tombol, pengaturan, kata tampilan yang menamai tiap daftar, dan setiap tema yang ingin tampak sebagai bagian darinya.
+Jenis huruf yang digambar untuk [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), front end PS2: menunya, petunjuk tombol, pengaturan, kata tampilan yang menamai tiap daftar, dan setiap tema yang ingin tampak sebagai bagian darinya.
 
 Hurufnya meniru tulisan logo PS2: satu goresan tipis dan rata, sudut persegi, huruf yang tersusun dari batang horizontal dan vertikal di atas kisi, serta bentuk terbuka logo itu sendiri (P tanpa batang di atas lengkungnya, angka 2 zig-zag). Hurufnya sempit, jadi satu baris penuh petunjuk tombol muat di layar 640 piksel.
 
@@ -85,7 +85,7 @@ Latin Dasar, Latin-1, dan Latin Diperluas A/B: 337 titik kode di setiap potongan
 
 ## Unduh
 
-Dari [Releases](https://github.com/akilluminati47/RIPPS2-fonts/releases), atau langsung dari repo ini:
+Dari [Releases](https://gitlab.com/akilluminati247/RIPPS2-fonts/-/releases), atau langsung dari repo ini:
 
 | Format | Berkas |
 |---|---|
@@ -104,7 +104,7 @@ font3=builtin:ripps2sleekbold          # Bold
 font1=builtin:ripps2sleekcase          # Bold Case
 ```
 
-[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) seluruhnya disusun dengannya. Tema lain dari keluarga OPL mana pun bisa memakai TTF dari foldernya sendiri seperti fon lainnya.
+[RIPgrid](https://gitlab.com/akilluminati247/RIPPS2-themes) seluruhnya disusun dengannya. Tema lain dari keluarga OPL mana pun bisa memakai TTF dari foldernya sendiri seperti fon lainnya.
 
 **Di web:**
 
@@ -151,5 +151,5 @@ Reserved Font Name-nya adalah Istok. Dikirim tanpa perubahan.
 
 Tidak ada di sini: Planet N Compact, huruf teks utama RIPPS2, milik [Iconian Fonts](https://www.iconian.com) dan tetap milik mereka; RIPPS2 One, tambalan satu glif untuk angka 1-nya, ikut bersamanya.
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">Tema</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">Fon</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">Tema</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">Fon</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 

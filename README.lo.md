@@ -38,7 +38,7 @@
 
 <p align="center"><sub>ການແປ README ພາສາອັງກິດ; ຖ້າແຕກຕ່າງກັນ ໃຫ້ຖືພາສາອັງກິດ. <a href="README.md">English</a></sub></p>
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">ທີມ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">ທີມ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 ![RIPPS2 Sleek](docs/logo.png)
 
@@ -46,10 +46,10 @@
 
 [![License OFL](https://img.shields.io/badge/license-OFL--1.1-orange?style=flat-square)](LICENSE-OFL)
 [![License MIT](https://img.shields.io/badge/tools-MIT-green?style=flat-square)](LICENSE-MIT)
-[![Releases](https://img.shields.io/github/v/release/akilluminati47/RIPPS2-fonts?style=flat-square)](https://github.com/akilluminati47/RIPPS2-fonts/releases)
-[![RIPPS2](https://img.shields.io/badge/made_for-RIPPS2-3c6ef0?style=flat-square)](https://github.com/akilluminati47/RIPPS2)
+[![Releases](https://img.shields.io/github/v/release/akilluminati47/RIPPS2-fonts?style=flat-square)](https://gitlab.com/akilluminati247/RIPPS2-fonts/-/releases)
+[![RIPPS2](https://img.shields.io/badge/made_for-RIPPS2-3c6ef0?style=flat-square)](https://gitlab.com/akilluminati247/RIPPS2)
 
-ຮູບແບບຕົວອັກສອນທີ່ແຕ້ມໃຫ້ [RIPPS2](https://github.com/akilluminati47/RIPPS2), ໜ້າໂປຣແກຣມສຳລັບ PS2: ເມນູ, ຄຳແນະນຳປຸ່ມ, ການຕັ້ງຄ່າ, ຄຳມຸມມອງທີ່ຕັ້ງຊື່ໃຫ້ແຕ່ລະລາຍການ, ແລະທຸກທີມທີ່ຢາກເບິ່ງຄືຂອງບ້ານ.
+ຮູບແບບຕົວອັກສອນທີ່ແຕ້ມໃຫ້ [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2), ໜ້າໂປຣແກຣມສຳລັບ PS2: ເມນູ, ຄຳແນະນຳປຸ່ມ, ການຕັ້ງຄ່າ, ຄຳມຸມມອງທີ່ຕັ້ງຊື່ໃຫ້ແຕ່ລະລາຍການ, ແລະທຸກທີມທີ່ຢາກເບິ່ງຄືຂອງບ້ານ.
 
 ຕົວອັກສອນເອົາຕົວໜັງສືຂອງໂລໂກ້ PS2 ເປັນແບບ: ເສັ້ນດຽວບາງ ແລະ ສະໝ່ຳສະເໝີ, ມຸມສີ່ຫຼ່ຽມ, ຕົວອັກສອນທີ່ສ້າງຈາກແທ່ງແນວນອນ ແລະ ແນວຕັ້ງເທິງຕາໜ່າງ, ແລະຮູບຊົງເປີດຂອງໂລໂກ້ເອງ (P ທີ່ບໍ່ມີກ້ານເທິງທ້ອງ, ເລກ 2 ແບບຊິກແຊັກ). ມັນແຄບ, ດັ່ງນັ້ນຄຳແນະນຳປຸ່ມທັງແຖວຈຶ່ງພໍດີຈໍ 640 ພິກເຊວ.
 
@@ -85,7 +85,7 @@
 
 ## ດາວໂຫຼດ
 
-ຈາກ [Releases](https://github.com/akilluminati47/RIPPS2-fonts/releases), ຫຼືໂດຍກົງຈາກຄັງນີ້:
+ຈາກ [Releases](https://gitlab.com/akilluminati247/RIPPS2-fonts/-/releases), ຫຼືໂດຍກົງຈາກຄັງນີ້:
 
 | ຮູບແບບ | ໄຟລ໌ |
 |---|---|
@@ -104,7 +104,7 @@ font3=builtin:ripps2sleekbold          # Bold
 font1=builtin:ripps2sleekcase          # Bold Case
 ```
 
-[RIPgrid](https://github.com/akilluminati47/RIPPS2-themes) ຈັດພິມດ້ວຍພວກມັນທັງໝົດ. ທີມອື່ນໃດໆໃນຕະກູນ OPL ສາມາດໃຊ້ໄຟລ໌ TTF ຈາກໂຟນເດີຂອງຕົນເອງຄືກັບຟອນໃດໆ.
+[RIPgrid](https://gitlab.com/akilluminati247/RIPPS2-themes) ຈັດພິມດ້ວຍພວກມັນທັງໝົດ. ທີມອື່ນໃດໆໃນຕະກູນ OPL ສາມາດໃຊ້ໄຟລ໌ TTF ຈາກໂຟນເດີຂອງຕົນເອງຄືກັບຟອນໃດໆ.
 
 **ໃນເວັບ:**
 
@@ -151,5 +151,5 @@ Istok Web ເປັນຂອງ Andrey V. Panov, ພາຍໃຕ້ SIL Open Fon
 
 ບໍ່ຢູ່ນີ້: Planet N Compact, ຟອນຂໍ້ຄວາມຫຼັກຂອງ RIPPS2, ເປັນຂອງ [Iconian Fonts](https://www.iconian.com) ແລະ ຍັງເປັນຂອງພວກເຂົາ; RIPPS2 One, ແພັດກລິບດຽວສຳລັບເລກ 1 ຂອງມັນ, ໄປນຳມັນ.
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">ທີມ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">ທີມ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
